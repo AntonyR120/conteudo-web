@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>exercício 5</title>
+        <meta charset="utf-8">
+        <meta lang="pt-br>">
+        <link rel="stylesheet" href="./exercicio5flex.css">
+    </head>
+    <body>
+      <div class="card">
+        <img src="../assets/images.jpeg" id="lulaCadeia">
+      <img src="https://i.pinimg.com/564x/c6/76/f1/c676f192c5cdac95e776aa09d46cb2ff.jpg" id="fezoL">
+      <h3>FAZ O L</h3>
+      <p>Lula está na cadeia</p>
+      <button onclick="facaoL()">Clique salvar o lula</button>
+      </div>
+      
+      <script>
+        function facaoL(){
+          let imgCadeia = document.getElementById('lulaCadeia');
+          imgCadeia.style.display = 'none';
+          let imgFazoL = document.getElementById('fezoL');
+          imgFazoL.style.display = 'block'
+          imgFazoL.style.animation = 'pulsar 0.2s ease-in infinite'
+        }
+      </script>
+    </body>
+</html>
